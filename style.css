@@ -39,6 +39,11 @@ a {
     text-decoration: none;
 }
 
+img {
+    display: block;
+    max-width: 100%;
+}
+
 a:focus-visible,
 button:focus-visible {
     outline: 2px solid #527fa7;
@@ -206,7 +211,6 @@ button:focus-visible {
     font-weight: 400;
 
     line-height: .98;
-
     letter-spacing: -.045em;
 }
 
@@ -267,6 +271,10 @@ button:focus-visible {
     color: var(--blue);
 }
 
+.text-link:hover {
+    color: var(--blue);
+}
+
 .secondary-link {
     color: var(--blue);
 
@@ -277,6 +285,9 @@ button:focus-visible {
 
     border-bottom: 1px solid currentColor;
 }
+
+
+/* PROFILE PICTURE */
 
 .hero-right {
     align-self: center;
@@ -302,19 +313,23 @@ button:focus-visible {
 
 .profile-frame {
     width: 100%;
+    height: 425px;
 
-    aspect-ratio: 4 / 5;
-
+    position: relative;
     overflow: hidden;
+
+    background: #e9edf0;
 
     border: 1px solid var(--line);
 }
 
 .profile-frame img {
-    display: block;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 
-    width: 100%;
-    height: 100%;
+    width: 100% !important;
+    height: 100% !important;
 
     object-fit: cover;
     object-position: center 70%;
@@ -382,7 +397,6 @@ button:focus-visible {
 .about-title h2 em,
 .recognition-header h2 em {
     color: var(--blue);
-
     font-weight: 400;
 }
 
@@ -391,7 +405,6 @@ button:focus-visible {
 
 .research-section {
     padding: 80px 0 90px;
-
     background: var(--white);
 }
 
@@ -412,6 +425,9 @@ button:focus-visible {
     line-height: 1.8;
 }
 
+
+/* RESEARCH ROWS */
+
 .research-list {
     border-top: 1px solid var(--line);
 }
@@ -420,7 +436,7 @@ button:focus-visible {
     min-height: 108px;
 
     display: grid;
-    grid-template-columns: 65px 1fr 390px;
+    grid-template-columns: 65px minmax(0, 1fr) 390px;
 
     gap: 28px;
     align-items: center;
@@ -497,7 +513,6 @@ button:focus-visible {
 
 .publications-section {
     padding: 80px 0 90px;
-
     background: var(--ink);
 }
 
@@ -544,7 +559,6 @@ button:focus-visible {
     color: #dce3ea;
 
     font-family: var(--serif);
-
     font-size: .95rem;
 }
 
@@ -601,7 +615,6 @@ button:focus-visible {
 
 .experience-section {
     padding: 80px 0 95px;
-
     background: var(--paper);
 }
 
@@ -654,7 +667,6 @@ button:focus-visible {
     justify-content: center;
 
     background: var(--ink);
-
     color: white;
 
     font-family: var(--serif);
@@ -701,7 +713,7 @@ button:focus-visible {
 }
 
 
-/* TRANSITION */
+/* RESEARCH TO PRACTICE */
 
 .research-practice {
     margin: 53px 0 20px;
@@ -709,7 +721,6 @@ button:focus-visible {
 
 .transition-line {
     height: 1px;
-
     background: var(--line);
 }
 
@@ -756,8 +767,7 @@ button:focus-visible {
     min-height: 105px;
 
     display: grid;
-
-    grid-template-columns: 62px minmax(0, 1fr) 155px;
+    grid-template-columns: 70px minmax(0, 1fr) 155px;
 
     gap: 23px;
     align-items: start;
@@ -767,75 +777,99 @@ button:focus-visible {
     border-bottom: 1px solid var(--line);
 }
 
+
+/* COMPANY LOGOS — FIXED */
+
 .work-logo {
-    width: 52px;
-    height: 52px;
+    width: 60px;
+    height: 60px;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    position: relative;
+    padding: 7px;
+
     overflow: hidden;
 
-    border: 1px solid var(--line);
+    background: #ffffff;
 
-    background: white;
+    border: 1px solid var(--line);
 }
 
 .work-logo img {
-    position: absolute;
-    inset: 6px;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
 
-    width: 38px;
-    height: 38px;
+    position: static !important;
 
-    margin: auto;
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: 46px;
+    max-height: 46px;
+
+    margin: 0;
 
     object-fit: contain;
-
-    visibility: hidden;
+    object-position: center;
 }
 
-.work-logo img[src="limetaya.png"] {
-    width: 36px;
-    height: 36px;
+
+/* LIMETAYA LOGO */
+
+.work-logo img[src$="limetaya.png"] {
+    width: 43px !important;
+    height: 43px !important;
 }
 
-.work-logo img[src="amazon.png"] {
-    width: 40px;
-    height: auto;
+
+/* AMAZON LOGO */
+
+.work-logo img[src$="amazon.png"] {
+    width: 46px !important;
+    height: auto !important;
 }
 
-.work-logo img[src="community-dreams.png"] {
-    width: 38px;
-    height: 38px;
+
+/* COMMUNITY DREAMS FOUNDATION LOGO */
+
+.work-logo img[src$="community-dreams.png"] {
+    width: 46px !important;
+    height: 46px !important;
 }
 
-.work-logo img[src="tcs.png"] {
-    width: 40px;
-    height: 40px;
+
+/* TCS LOGO */
+
+.work-logo img[src$="tcs.png"] {
+    width: 46px !important;
+    height: 46px !important;
 }
 
-.work-logo img[src="deloitte.png"] {
-    width: 40px;
-    height: auto;
+
+/* DELOITTE LOGO */
+
+.work-logo img[src$="deloitte.png"] {
+    width: 46px !important;
+    height: auto !important;
 }
+
+
+/* REMOVE UNNECESSARY LOGO PLACEHOLDERS */
 
 .logo-fallback {
-    color: var(--blue);
-
-    font-size: .7rem;
-    font-weight: 700;
+    display: none !important;
 }
 
 .work-logo.logo-loaded img {
-    visibility: visible;
+    display: block !important;
+    visibility: visible !important;
 }
 
-.work-logo.logo-loaded .logo-fallback {
-    visibility: hidden;
-}
+
+/* WORK POSITION */
 
 .work-position h3 {
     color: var(--ink);
@@ -883,7 +917,6 @@ button:focus-visible {
 
 .about-section {
     padding: 80px 0 90px;
-
     background: var(--white);
 }
 
@@ -891,7 +924,6 @@ button:focus-visible {
     margin: 47px 0 67px;
 
     display: grid;
-
     grid-template-columns: 1fr 1fr;
 
     gap: 100px;
@@ -932,7 +964,7 @@ button:focus-visible {
     min-height: 95px;
 
     display: grid;
-    grid-template-columns: 155px 1fr;
+    grid-template-columns: 155px minmax(0, 1fr);
 
     gap: 28px;
     align-items: center;
@@ -1023,8 +1055,7 @@ button:focus-visible {
 
 .milestone-grid {
     display: grid;
-
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
 
     border-top: 1px solid var(--line);
     border-left: 1px solid var(--line);
@@ -1085,7 +1116,6 @@ button:focus-visible {
 
 .contact-grid {
     display: grid;
-
     grid-template-columns: 1fr 1fr;
 
     gap: 100px;
@@ -1182,7 +1212,7 @@ button:focus-visible {
 }
 
 
-/* TABLET */
+/* TABLET RESPONSIVENESS */
 
 @media (max-width: 1000px) {
 
@@ -1195,7 +1225,7 @@ button:focus-visible {
     }
 
     .research-row {
-        grid-template-columns: 45px 1fr 320px;
+        grid-template-columns: 45px minmax(0, 1fr) 320px;
         gap: 20px;
     }
 
@@ -1206,7 +1236,7 @@ button:focus-visible {
 }
 
 
-/* MOBILE */
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 800px) {
 
@@ -1277,6 +1307,7 @@ button:focus-visible {
 
     .profile-frame {
         width: 100%;
+        height: 425px;
     }
 
     .image-caption {
@@ -1330,11 +1361,21 @@ button:focus-visible {
     }
 
     .work-row {
-        grid-template-columns: 53px minmax(0, 1fr);
+        grid-template-columns: 60px minmax(0, 1fr);
 
         gap: 14px;
 
         padding: 20px 0;
+    }
+
+    .work-logo {
+        width: 54px;
+        height: 54px;
+    }
+
+    .work-logo img {
+        max-width: 40px;
+        max-height: 40px;
     }
 
     .work-date {
@@ -1353,7 +1394,7 @@ button:focus-visible {
     }
 
     .education-row {
-        grid-template-columns: 130px 1fr;
+        grid-template-columns: 130px minmax(0, 1fr);
     }
 
     .milestone-grid {
@@ -1363,7 +1404,7 @@ button:focus-visible {
 }
 
 
-/* SMALL MOBILE */
+/* SMALL MOBILE DEVICES */
 
 @media (max-width: 520px) {
 
@@ -1383,6 +1424,15 @@ button:focus-visible {
 
     .hero-intro {
         font-size: .98rem;
+    }
+
+    .hero-right {
+        max-width: 100%;
+    }
+
+    .profile-frame {
+        height: auto;
+        aspect-ratio: 4 / 5;
     }
 
     .research-section,
