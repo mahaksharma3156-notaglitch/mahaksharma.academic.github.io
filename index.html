@@ -1,10 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Mahak Sharma | AI & Machine Learning Research</title>
+
+    <meta name="description" content="Mahak Sharma — AI/ML researcher and founding engineer working on continual learning, computer vision, human-AI collaboration and AI-driven cybersecurity.">
+
+    <meta name="theme-color" content="#172536">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,6 +22,10 @@
 
 <body>
 
+<a class="skip-link" href="#main-content">
+    Skip to content
+</a>
+
 <header class="site-header">
 
     <div class="header-inner">
@@ -25,15 +35,21 @@
             <span>Mahak Sharma</span>
         </a>
 
-        <button class="menu-toggle" aria-label="Open navigation">
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="site-navigation">
             ☰
         </button>
 
-        <nav class="nav-links">
+        <nav class="nav-links" id="site-navigation" aria-label="Main navigation">
+            <a href="#home">Home</a>
             <a href="#research">Research</a>
             <a href="#publications">Publications</a>
             <a href="#experience">Experience</a>
             <a href="#about">About</a>
+            <a href="#recognition">Recognition</a>
             <a href="#contact">Contact</a>
         </nav>
 
@@ -42,7 +58,7 @@
 </header>
 
 
-<main>
+<main id="main-content">
 
 <!-- HERO -->
 
@@ -66,8 +82,10 @@
         <div class="hero-rule"></div>
 
         <p class="hero-intro">
-            AI/ML researcher and Machine Learning Engineer exploring
-            reliable, human-centered, and secure intelligent systems.
+            I am an AI/ML researcher and founding engineer at
+            Limetaya Technology. My research explores how intelligent
+            systems can learn continuously, understand human behavior,
+            and remain dependable in changing environments.
         </p>
 
         <div class="hero-actions">
@@ -76,10 +94,8 @@
                 Explore research <span>↗</span>
             </a>
 
-            <a href="Mahak_Sharma_CV.pdf"
-               class="cv-link"
-               download>
-                Download CV
+            <a href="#contact" class="secondary-link">
+                Get in touch
             </a>
 
         </div>
@@ -95,13 +111,14 @@
         </div>
 
         <div class="profile-frame">
-            <img src="profile.jpg" alt="Mahak Sharma">
+            <img src="profile.jpg"
+                 alt="Mahak Sharma"
+                 fetchpriority="high">
         </div>
 
         <p class="image-caption">
-            Research interests at the intersection of
-            artificial intelligence, human behavior,
-            and cybersecurity.
+            Exploring learning, adaptation, human-AI collaboration
+            and intelligent security.
         </p>
 
     </div>
@@ -109,7 +126,7 @@
 </section>
 
 
-<!-- RESEARCH -->
+<!-- RESEARCH INTERESTS -->
 
 <section id="research" class="research-section">
 
@@ -128,16 +145,15 @@
             </h2>
 
             <p>
-                My research explores machine learning systems that are
-                adaptive, human-centered, and secure.
+                I study how intelligent systems learn, adapt,
+                and remain reliable as their data, users,
+                and environments change.
             </p>
 
         </div>
 
 
         <div class="research-list">
-
-            <!-- 01 -->
 
             <article class="research-row">
 
@@ -155,8 +171,6 @@
             </article>
 
 
-            <!-- 02 -->
-
             <article class="research-row">
 
                 <div class="research-number">02</div>
@@ -172,8 +186,6 @@
 
             </article>
 
-
-            <!-- 03 -->
 
             <article class="research-row">
 
@@ -191,8 +203,6 @@
             </article>
 
 
-            <!-- 04 -->
-
             <article class="research-row">
 
                 <div class="research-number">04</div>
@@ -202,14 +212,13 @@
                 </div>
 
                 <div class="research-description">
-                    Machine learning systems that adapt to new information
-                    while retaining previously acquired knowledge.
+                    Understanding learning, memory, catastrophic
+                    forgetting, and knowledge retention in neural
+                    networks as they adapt to new information.
                 </div>
 
             </article>
 
-
-            <!-- 05 -->
 
             <article class="research-row">
 
@@ -220,14 +229,13 @@
                 </div>
 
                 <div class="research-description">
-                    Understanding interaction, trust, and decision-making
-                    between people and intelligent systems.
+                    Understanding human behavior, trust calibration,
+                    and decision-making between people and
+                    intelligent systems.
                 </div>
 
             </article>
 
-
-            <!-- 06 -->
 
             <article class="research-row">
 
@@ -238,8 +246,9 @@
                 </div>
 
                 <div class="research-description">
-                    Intelligent approaches to cybersecurity, access control,
-                    and evolving cyber risk.
+                    Intelligent approaches to cybersecurity,
+                    adaptive access control, risk governance,
+                    and evolving cyber threats.
                 </div>
 
             </article>
@@ -254,8 +263,9 @@
             </div>
 
             <div class="interest-text">
-                Artificial Intelligence & Machine Learning
-                (Computer Vision, Deep Learning, Continual Learning)
+                Artificial Intelligence &amp; Machine Learning
+                (Computer Vision, Deep Learning, Continual Learning,
+                Neural Networks)
                 <span>|</span>
                 Human-AI Collaboration
                 <span>|</span>
@@ -269,7 +279,7 @@
 </section>
 
 
-<!-- PUBLICATIONS -->
+<!-- PUBLICATIONS AND MANUSCRIPTS -->
 
 <section id="publications" class="publications-section">
 
@@ -277,7 +287,7 @@
 
         <div class="section-topline dark-line">
             <span>03</span>
-            <span>PUBLICATIONS</span>
+            <span>PUBLICATIONS &amp; MANUSCRIPTS</span>
         </div>
 
         <div class="publication-heading">
@@ -296,7 +306,7 @@
 
                 <div class="publication-meta">
                     <span>2026</span>
-                    <small>ACCEPTED</small>
+                    <small>UNDER REVIEW</small>
                 </div>
 
                 <div class="publication-main">
@@ -307,8 +317,13 @@
                         A Machine Learning Framework
                     </h3>
 
-                    <p>
-                        Sharma, M. · <em>AI & Society</em>
+                    <p>Sharma, M.</p>
+
+                    <p class="publication-description">
+                        Multimodal modeling of facial expressions,
+                        vocal characteristics, and behavioral signals
+                        to investigate overtrust and undertrust in
+                        human-AI collaboration.
                     </p>
 
                 </div>
@@ -321,20 +336,25 @@
             <article class="publication-row">
 
                 <div class="publication-meta">
-                    <span>2026</span>
-                    <small>ACCEPTED</small>
+                    <span>2025</span>
+                    <small>UNDER REVIEW</small>
                 </div>
 
                 <div class="publication-main">
 
                     <h3>
-                        An AI-Augmented Governance Architecture for Dynamic
-                        Cybersecurity Risk Management in SMEs: Design,
-                        Implementation, and Longitudinal Assessment
+                        An AI-Augmented Governance Architecture for
+                        Dynamic Cybersecurity Risk Management in SMEs:
+                        Design, Implementation, and Longitudinal Assessment
                     </h3>
 
-                    <p>
-                        Sharma, M. · <em>Computers & Security</em>
+                    <p>Sharma, M.</p>
+
+                    <p class="publication-description">
+                        An AI-augmented risk governance architecture
+                        combining continuous threat assessment,
+                        contextual risk prioritization, and
+                        human-in-the-loop cybersecurity decision support.
                     </p>
 
                 </div>
@@ -347,7 +367,7 @@
             <article class="publication-row">
 
                 <div class="publication-meta">
-                    <span>2026</span>
+                    <span>Ongoing</span>
                     <small>IN PREPARATION</small>
                 </div>
 
@@ -358,8 +378,14 @@
                         Continual Learning via Dynamic Network Motifs
                     </h3>
 
-                    <p>
-                        Sharma, M.
+                    <p>Sharma, M.</p>
+
+                    <p class="publication-description">
+                        A proposed replay-free continual learning
+                        framework that consolidates recurring
+                        computational motifs to investigate catastrophic
+                        forgetting, cross-task interference, and
+                        representational drift.
                     </p>
 
                 </div>
@@ -396,8 +422,8 @@
             </p>
 
             <h2>
-                Academic<br>
-                <em>foundation.</em>
+                Research<br>
+                <em>experience.</em>
             </h2>
 
         </div>
@@ -405,28 +431,31 @@
 
         <div class="research-experience-list">
 
+            <!-- INDEPENDENT RESEARCH 1 -->
+
             <article class="research-experience-row">
 
-                <div class="experience-year">
-                    2021–22
-                </div>
+                <div class="experience-year">Ongoing</div>
 
-                <div class="experience-marker">
-                    R
-                </div>
+                <div class="experience-marker">I</div>
 
                 <div class="experience-content">
 
                     <h3>
-                        Research Assistant
+                        Continual Learning &amp; Neural Network Research
                     </h3>
 
                     <p class="experience-area">
-                        Computer Vision & Deep Learning
+                        Independent Research
                     </p>
 
-                    <p class="experience-org">
-                        Medi-Caps University
+                    <p class="experience-description">
+                        Investigating replayless structural consolidation,
+                        stability-plasticity trade-offs, cross-task
+                        interference, and representational drift.
+                        The research explores preserving previously
+                        acquired knowledge without storing historical
+                        training samples.
                     </p>
 
                 </div>
@@ -434,28 +463,135 @@
             </article>
 
 
+            <!-- INDEPENDENT RESEARCH 2 -->
+
             <article class="research-experience-row">
 
-                <div class="experience-year">
-                    2020–21
-                </div>
+                <div class="experience-year">2026</div>
 
-                <div class="experience-marker">
-                    R
-                </div>
+                <div class="experience-marker">I</div>
 
                 <div class="experience-content">
 
                     <h3>
-                        Research Assistant
+                        Multimodal Learning &amp; Human-AI Collaboration
                     </h3>
 
                     <p class="experience-area">
-                        Cybersecurity & Cloud Access Control
+                        Independent Research
+                    </p>
+
+                    <p class="experience-description">
+                        Developed a multimodal machine learning framework
+                        integrating facial expressions, vocal
+                        characteristics, and behavioral signals to
+                        identify trust miscalibration in human-AI
+                        collaboration.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- INDEPENDENT RESEARCH 3 -->
+
+            <article class="research-experience-row">
+
+                <div class="experience-year">2025</div>
+
+                <div class="experience-marker">I</div>
+
+                <div class="experience-content">
+
+                    <h3>
+                        AI-Driven Cybersecurity &amp; Risk Governance
+                    </h3>
+
+                    <p class="experience-area">
+                        Independent Research
+                    </p>
+
+                    <p class="experience-description">
+                        Designed an AI-augmented governance architecture
+                        integrating continuous threat assessment,
+                        contextual risk prioritization, and
+                        human-in-the-loop decision support. Developed
+                        a longitudinal evaluation methodology for
+                        evolving threat conditions.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- RESEARCH ASSISTANT -->
+
+            <article class="research-experience-row">
+
+                <div class="experience-year">
+                    Jan – Dec 2021
+                </div>
+
+                <div class="experience-marker">R</div>
+
+                <div class="experience-content">
+
+                    <h3>
+                        Research Assistant | Teaching Assistant
+                    </h3>
+
+                    <p class="experience-area">
+                        Computer Vision &amp; Deep Learning
                     </p>
 
                     <p class="experience-org">
                         Medi-Caps University
+                    </p>
+
+                    <p class="experience-description">
+                        Developed attention-enhanced CNN-BiLSTM models
+                        for spontaneous versus posed facial expression
+                        classification using facial Action Units,
+                        optical flow, and head pose features. Conducted
+                        controlled ablation studies on MMEW and
+                        CAS(ME)² datasets.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- RESEARCH ASSISTANT -->
+
+            <article class="research-experience-row">
+
+                <div class="experience-year">
+                    Jul – Dec 2020
+                </div>
+
+                <div class="experience-marker">R</div>
+
+                <div class="experience-content">
+
+                    <h3>Research Assistant</h3>
+
+                    <p class="experience-area">
+                        Cybersecurity &amp; Cloud Access Control
+                    </p>
+
+                    <p class="experience-org">
+                        Medi-Caps University
+                    </p>
+
+                    <p class="experience-description">
+                        Implemented hybrid authentication and adaptive
+                        access control architectures across AWS and
+                        Azure. Evaluated security-performance trade-offs
+                        using authentication latency, throughput,
+                        false acceptance rates, and false rejection rates.
                     </p>
 
                 </div>
@@ -513,34 +649,111 @@
 
         <div class="work-list">
 
+            <!-- LIMETAYA -->
+
             <article class="work-row">
 
                 <div class="work-logo">
-                    <img src="amazon.png" alt="Amazon">
+
+                    <span class="logo-fallback">LT</span>
+
+                    <img src="limetaya.png"
+                         alt="Limetaya Technology"
+                         loading="lazy">
+
                 </div>
 
                 <div class="work-position">
-                    <h3>Machine Learning Engineer</h3>
-                    <p>Amazon</p>
+
+                    <h3>Founding AI/ML Engineer</h3>
+
+                    <p>Limetaya Technology</p>
+
+                    <p class="work-description">
+                        Leading applied research in retrieval-augmented
+                        generation and low-resource domain adaptation.
+                        Developing reproducible Python and PyTorch
+                        training and evaluation pipelines, conducting
+                        experiments, benchmarking models, and mentoring
+                        engineers. Achieved a 12% improvement in F1
+                        and reduced experiment-to-deployment time
+                        from three weeks to five days.
+                    </p>
+
                 </div>
 
                 <div class="work-date">
-                    Jul 2025 — Present
+                    Aug 2026 — Present
                 </div>
 
             </article>
 
 
+            <!-- AMAZON -->
+
             <article class="work-row">
 
                 <div class="work-logo">
-                    <img src="community-dreams.png"
-                         alt="Community Dreams Foundation">
+
+                    <span class="logo-fallback">A</span>
+
+                    <img src="amazon.png"
+                         alt="Amazon"
+                         loading="lazy">
+
                 </div>
 
                 <div class="work-position">
+
+                    <h3>Machine Learning Engineer</h3>
+
+                    <p>Amazon</p>
+
+                    <p class="work-description">
+                        Designed and evaluated machine learning models
+                        for recommendation systems, ranking,
+                        personalization, and natural language processing.
+                        Developed Python, SQL, and PySpark pipelines
+                        and trained deep learning models using AWS SageMaker.
+                    </p>
+
+                </div>
+
+                <div class="work-date">
+                    Jul 2025 — Aug 2026
+                </div>
+
+            </article>
+
+
+            <!-- COMMUNITY DREAMS FOUNDATION -->
+
+            <article class="work-row">
+
+                <div class="work-logo">
+
+                    <span class="logo-fallback">CD</span>
+
+                    <img src="community-dreams.png"
+                         alt="Community Dreams Foundation"
+                         loading="lazy">
+
+                </div>
+
+                <div class="work-position">
+
                     <h3>Program Manager</h3>
+
                     <p>Community Dreams Foundation</p>
+
+                    <p class="work-description">
+                        Managed AI/ML technology programs, collaborating
+                        with engineers, data scientists, and community
+                        stakeholders to develop scalable technology
+                        solutions and establish measurable technical
+                        milestones.
+                    </p>
+
                 </div>
 
                 <div class="work-date">
@@ -550,16 +763,32 @@
             </article>
 
 
+            <!-- TCS -->
+
             <article class="work-row">
 
                 <div class="work-logo">
+
+                    <span class="logo-fallback">TCS</span>
+
                     <img src="tcs.png"
-                         alt="Tata Consultancy Services">
+                         alt="Tata Consultancy Services"
+                         loading="lazy">
+
                 </div>
 
                 <div class="work-position">
+
                     <h3>Systems Engineer</h3>
+
                     <p>Tata Consultancy Services</p>
+
+                    <p class="work-description">
+                        Developed machine learning solutions for
+                        intelligent data validation, process automation,
+                        and client behavior segmentation.
+                    </p>
+
                 </div>
 
                 <div class="work-date">
@@ -569,16 +798,33 @@
             </article>
 
 
+            <!-- DELOITTE -->
+
             <article class="work-row">
 
                 <div class="work-logo">
+
+                    <span class="logo-fallback">D</span>
+
                     <img src="deloitte.png"
-                         alt="Deloitte">
+                         alt="Deloitte"
+                         loading="lazy">
+
                 </div>
 
                 <div class="work-position">
+
                     <h3>Senior Analyst</h3>
+
                     <p>Deloitte USI</p>
+
+                    <p class="work-description">
+                        Developed machine learning models for demand
+                        forecasting and unsupervised anomaly detection
+                        to improve operational efficiency and
+                        financial risk mitigation.
+                    </p>
+
                 </div>
 
                 <div class="work-date">
@@ -600,7 +846,7 @@
 
     <div class="wide-container">
 
-        <div class="section-topline dark-line">
+        <div class="section-topline">
             <span>05</span>
             <span>ABOUT</span>
         </div>
@@ -621,21 +867,41 @@
             <div class="about-text">
 
                 <p>
-                    My background combines graduate study in Management
-                    Information Systems with computer science training
-                    and experience across research and industry.
+                    My background combines graduate training in
+                    Management Information Systems and Computer
+                    Applications with academic research and industry
+                    experience in artificial intelligence and
+                    machine learning.
                 </p>
 
                 <p>
-                    I am interested in problems at the intersection of
-                    machine learning, human behavior, intelligent systems,
-                    and cybersecurity.
+                    My professional journey has taken me through
+                    organizations such as Deloitte and Amazon to
+                    my current position as a founding AI/ML engineer
+                    at Limetaya Technology. Throughout these
+                    transitions, research has remained a constant
+                    part of my intellectual and professional development.
+                </p>
+
+                <p>
+                    I am particularly interested in understanding
+                    the mechanisms underlying learning, memory,
+                    and adaptation, and in developing intelligent
+                    systems that remain reliable as their environments,
+                    users, and knowledge evolve.
+                </p>
+
+                <p>
+                    I welcome research collaborations and opportunities
+                    for doctoral study in Computer Science.
                 </p>
 
             </div>
 
         </div>
 
+
+        <!-- EDUCATION -->
 
         <div class="education-block">
 
@@ -647,7 +913,7 @@
             <div class="education-row">
 
                 <span class="education-date">
-                    2023–2024
+                    Jul 2023 — Jun 2024
                 </span>
 
                 <div>
@@ -668,7 +934,7 @@
             <div class="education-row">
 
                 <span class="education-date">
-                    2019–2022
+                    Aug 2019 — Apr 2022
                 </span>
 
                 <div>
@@ -687,6 +953,73 @@
 
         </div>
 
+
+        <!-- RESEARCH AND TECHNICAL SKILLS -->
+
+        <div class="skills-block">
+
+            <div class="education-label">
+                RESEARCH &amp; TECHNICAL SKILLS
+            </div>
+
+
+            <div class="skills-grid">
+
+                <article>
+
+                    <h3>Research Methodology</h3>
+
+                    <p>
+                        Research design, experimental design,
+                        systematic literature reviews, ablation
+                        studies, statistical analysis, benchmarking,
+                        model evaluation, and reproducible research.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <h3>Artificial Intelligence &amp; Machine Learning</h3>
+
+                    <p>
+                        Deep learning, continual learning, neural
+                        networks, recommender systems, computer vision,
+                        multimodal learning, CNN-BiLSTM, OpenFace,
+                        RAG, and semantic retrieval.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <h3>Programming &amp; Frameworks</h3>
+
+                    <p>
+                        Python, SQL, PySpark, PyTorch, TensorFlow,
+                        and scikit-learn.
+                    </p>
+
+                </article>
+
+
+                <article>
+
+                    <h3>Cloud &amp; Cybersecurity</h3>
+
+                    <p>
+                        AWS, Azure, SageMaker, MLOps,
+                        RBAC, ABAC, and AI governance.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
     </div>
 
 </section>
@@ -694,7 +1027,7 @@
 
 <!-- RECOGNITION -->
 
-<section class="recognition-section">
+<section id="recognition" class="recognition-section">
 
     <div class="wide-container">
 
@@ -718,7 +1051,7 @@
 
             <article class="milestone">
 
-                <span>01</span>
+                <span>01 / 2020</span>
 
                 <h3>
                     Best Research Presentation Award
@@ -733,7 +1066,7 @@
 
             <article class="milestone">
 
-                <span>02</span>
+                <span>02 / 2023</span>
 
                 <h3>
                     TCS GEMS Award
@@ -748,7 +1081,7 @@
 
             <article class="milestone">
 
-                <span>03</span>
+                <span>03 / 2024</span>
 
                 <h3>
                     AWS Certified Machine Learning
@@ -763,14 +1096,14 @@
 
             <article class="milestone">
 
-                <span>04</span>
+                <span>04 / 2024</span>
 
                 <h3>
                     CompTIA Security+
                 </h3>
 
                 <p>
-                    Cybersecurity certification
+                    Cybersecurity Certification
                 </p>
 
             </article>
@@ -816,6 +1149,12 @@
                     <span>↗</span>
                 </a>
 
+                <a href="https://www.linkedin.com/in/8mahakms/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn <span>↗</span>
+                </a>
+
             </div>
 
         </div>
@@ -826,6 +1165,8 @@
 
 </main>
 
+
+<!-- FOOTER -->
 
 <footer class="footer">
 
@@ -843,4 +1184,5 @@
 <script src="script.js"></script>
 
 </body>
+
 </html>
